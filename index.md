@@ -68,8 +68,8 @@
 </head>
 <body>
     <main>
-        <h1>Gilbertine Weekend Away - Hereford 2024</h1>
-        <p>For the Gilbertine Lab, weekend away 2024, we headed to Hereford to sample the River Wye, through a day of canoeing.</p>
+        <h1>Gilbertine Weekend Away - Isle of Wight 2026</h1>
+        <p>For the Gilbertine Lab, weekend away 2026, we headed to Sandown on the Isle of Wight to see Osbourne house, walk to the needles, escape from a room, and go on a ferry.</p>
         <section class="gallery">
             <figure class="gallery-item">
                 <a href="images/IMG_5436.jpg" data-lightbox="gallery" data-title="The weekend Logo">
