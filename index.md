@@ -72,113 +72,161 @@
         <p>For the Gilbertine Lab, weekend away 2026, we headed to Sandown on the Isle of Wight to see Osbourne house, walk to the needles, escape from a room, and go on a ferry.</p>
         <section class="gallery">
             <figure class="gallery-item">
-                <a href="images/IMG_5436.jpg" data-lightbox="gallery" data-title="The weekend Logo">
-                    <img src="images/IMG_5436.jpg" alt="Gilbertine Weekend Away 2024 Logo" loading="lazy">
+                <a href="images/TripIoW2026/1a.jpg" data-lightbox="gallery" data-title="On the Ferry">
+                    <img src="images/TripIoW2026/1a.jpg" alt="On the Ferry" loading="lazy">
                 </a>
-                <figcaption class="caption">The weekend Logo</figcaption>
+                <figcaption class="caption">On the Ferry</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/IMG-20240712-WA0003.jpg" data-lightbox="gallery" data-title="On top of the Malvern Hills">
-                    <img src="images/IMG-20240712-WA0003.jpg" alt="Group on top of the Malvern Hills" loading="lazy">
+                <a href="images/TripIoW20261c.jpg" data-lightbox="gallery" data-title="Osbourne House">
+                    <img src="images/v/1c.jpg" alt="Osbourne House" loading="lazy">
                 </a>
-                <figcaption class="caption">On top of the Malvern Hills</figcaption>
+                <figcaption class="caption">Osbourne House</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/IMG-20240712-WA0007.jpg" data-lightbox="gallery" data-title="A cow">
-                    <img src="images/IMG-20240712-WA0007-w.jpg" alt="A cow on the hillside" loading="lazy">
+                <a href="images/TripIoW2026/1c1.jpg" data-lightbox="gallery" data-title="Walking to the beach">
+                    <img src="images/TripIoW2026/1c1.jpg" alt="Walking to the beach" loading="lazy">
                 </a>
-                <figcaption class="caption">A cow</figcaption>
+                <figcaption class="caption">Walking to the beach</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/IMG-20240712-WA0013.jpg" data-lightbox="gallery" data-title="Pretty view of Malvern Hills">
-                    <img src="images/IMG-20240712-WA0013.jpg" alt="Pretty view of Malvern Hills" loading="lazy">
+                <a href="images/TripIoW2026/1d.jpg" data-lightbox="gallery" data-title="Gilbertines">
+                    <img src="images/TripIoW2026/1d.jpg" alt="Gilbertines" loading="lazy">
                 </a>
-                <figcaption class="caption">Pretty view of Malvern Hills</figcaption>
+                <figcaption class="caption">Gilbertines</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/IMG-20240713-WA0001.jpg" data-lightbox="gallery" data-title="Canoeing on the River Wye">
-                    <img src="images/IMG-20240713-WA0001.jpg" alt="Canoeing on the River Wye" loading="lazy">
+                <a href="images/TripIoW2026/1f.jpg" data-lightbox="gallery" data-title="Gilbertines">
+                    <img src="images/TripIoW2026/1f.jpg" alt="Gilbertines" loading="lazy">
                 </a>
-                <figcaption class="caption">Canoeing on the River Wye</figcaption>
+                <figcaption class="caption">Gilbertines</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/IMG-20240713-WA0003.jpg" data-lightbox="gallery" data-title="The Group, with Sadegh and I after just capsizing">
-                    <img src="images/IMG-20240713-WA0003.jpg" alt="The Group, with Sadegh and I after just capsizing" loading="lazy">
+                <a href="images/TripIoW2026/2a.jpg" data-lightbox="gallery" data-title="TXu">
+                    <img src="images/TripIoW2026/2a.jpg" alt="Xu" loading="lazy">
                 </a>
-                <figcaption class="caption">The Group, with Sadegh and I after just capsizing</figcaption>
+                <figcaption class="caption">Xu</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/IMG-20240713-WA0004.jpg" data-lightbox="gallery" data-title="Ed and Xu">
-                    <img src="images/IMG-20240713-WA0004.jpg" alt="Ed and Xu" loading="lazy">
+                <a href="images/TripIoW2026/2b.jpg" data-lightbox="gallery" data-title="Will">
+                    <img src="images/TripIoW2026/2b.jpg" alt="Will" loading="lazy">
                 </a>
-                <figcaption class="caption">Ed and Xu</figcaption>
+                <figcaption class="caption">Will</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/IMG-20240713-WA0007.jpg" data-lightbox="gallery" data-title="Adrienne and Mona">
-                    <img src="images/IMG-20240713-WA0007.jpg" alt="Adrienne and Mona" loading="lazy">
+                <a href="images/TripIoW2026/3.jpg" data-lightbox="gallery" data-title="Adrienne and Mona">
+                    <img src="images/TripIoW2026/3.jpg" alt="On Tennyson Way="lazy">
                 </a>
                 <figcaption class="caption">Adrienne and Mona</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/IMG-20240713-WA0009.jpg" data-lightbox="gallery" data-title="Moored up for lunch">
-                    <img src="images/IMG-20240713-WA0009.jpg" alt="Moored up for lunch" loading="lazy">
+                <a href="images/TripIoW2026/4.jpg" data-lightbox="gallery" data-title="Needles">
+                    <img src="images/TripIoW2026/4.jpg" alt="Needles" loading="lazy">
                 </a>
-                <figcaption class="caption">Moored up for lunch</figcaption>
+                <figcaption class="caption">Needles</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/IMG-20240713-WA0013.jpg" data-lightbox="gallery" data-title="We did it! 11 miles 4.5 hours">
-                    <img src="images/IMG-20240713-WA0013.jpg" alt="We did it! 11 miles 4.5 hours" loading="lazy">
+                <a href="images/TripIoW2026/4a.jpg" data-lightbox="gallery" data-title="Gilbertines">
+                    <img src="images/TripIoW2026/4a.jpg" alt="Gilbertines" loading="lazy">
                 </a>
-                <figcaption class="caption">We did it! 11 miles 4.5 hours</figcaption>
+                <figcaption class="caption">Gilbertines</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/IMG-20240713-WA0016.jpg" data-lightbox="gallery" data-title="Hay on Wye Castle for Lunch">
-                    <img src="images/IMG-20240713-WA0016.jpg" alt="Hay on Wye Castle for Lunch" loading="lazy">
+                <a href="images/TripIoW2026/4b.jpg" data-lightbox="gallery" data-title="Needles">
+                    <img src="images/TripIoW2026/4b.jpg" alt="Needles" loading="lazy">
                 </a>
-                <figcaption class="caption">Hay on Wye Castle for Lunch</figcaption>
+                <figcaption class="caption">Needles</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/PXL_20240713_195348632.MP.jpg" data-lightbox="gallery" data-title="Sadegh and Ed playing Pool">
-                    <img src="images/PXL_20240713_195348632.MP.jpg" alt="Sadegh and Ed playing Pool" loading="lazy">
+                <a href="images/PXL_20240713_195348632.MP.jpg" data-lightbox="gallery" data-title="Needles Battery">
+                    <img src="images/PXL_20240713_195348632.MP.jpg" alt="Needles Battery" loading="lazy">
                 </a>
-                <figcaption class="caption">Sadegh and Ed playing Pool</figcaption>
+                <figcaption class="caption">Needles Battery</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/PXL_20240713_091408242.jpg" data-lightbox="gallery" data-title="Paddling">
-                    <img src="images/PXL_20240713_091408242.jpg" alt="Paddling" loading="lazy">
+                <a href="images/TripIoW2026/5.jpg" data-lightbox="gallery" data-title="Escape room">
+                    <img src="images/TripIoW2026/5.jpg" alt="Escape room" loading="lazy">
                 </a>
-                <figcaption class="caption">Paddling</figcaption>
+                <figcaption class="caption">Escape room</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/IMG-20240713-WA0008.jpg" data-lightbox="gallery" data-title="Flowers">
-                    <img src="images/IMG-20240713-WA0008.jpg" alt="Flowers" loading="lazy">
+                <a href="images/TripIoW2026/7.jpg" data-lightbox="gallery" data-title="BBQ">
+                    <img src="images/TripIoW2026/7.jpg" alt="BBQ" loading="lazy">
                 </a>
-                <figcaption class="caption">Flowers</figcaption>
+                <figcaption class="caption">BBQ</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/IMG-20240712-WA0001.jpg" data-lightbox="gallery" data-title="Tesco">
-                    <img src="images/IMG-20240712-WA0001.jpg" alt="Tesco" loading="lazy">
+                <a href="images/TripIoW2026/11.jpg" data-lightbox="gallery" data-title="Tesco">
+                    <img src="images/TripIoW2026/11.jpg" alt="Tesco" loading="lazy">
                 </a>
                 <figcaption class="caption">Tesco</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/IMG-20240714-WA0000.jpg" data-lightbox="gallery" data-title="Treasure Trail in Hereford">
-                    <img src="images/IMG-20240714-WA0000.jpg" alt="Treasure Trail in Hereford" loading="lazy">
+                <a href="images/TripIoW2026/11b.jpg" data-lightbox="gallery" data-title="Oberon">
+                    <img src="images/TripIoW2026/11b.jpg" alt="Oberon" loading="lazy">
                 </a>
-                <figcaption class="caption">Treasure Trail in Hereford</figcaption>
+                <figcaption class="caption">Oberon</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/IMG-20240714-WA0001.jpg" data-lightbox="gallery" data-title="Edgar and Xu">
-                    <img src="images/IMG-20240714-WA0001.jpg" alt="Edgar and Xu" loading="lazy">
+                <a href="images/TripIoW2026/11c.jpg" data-lightbox="gallery" data-title="World Cup">
+                    <img src="images/TripIoW2026/11c.jpg" alt="World Cup" loading="lazy">
                 </a>
-                <figcaption class="caption">Edgar and Xu</figcaption>
+                <figcaption class="caption">World Cup</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/IMG-20240714-WA0006.jpg" data-lightbox="gallery" data-title="The King Pigeon">
-                    <img src="images/IMG-20240714-WA0006.jpg" alt="The King Pigeon" loading="lazy">
+                <a href="images/TripIoW2026/11d.jpg" data-lightbox="gallery" data-title="Poetry for neanderthals">
+                    <img src="images/TripIoW2026/11d.jpg" alt="Poetry for neanderthals" loading="lazy">
                 </a>
-                <figcaption class="caption">The King Pigeon</figcaption>
-            </figure>                        
+                <figcaption class="caption">Poetry for neanderthals</figcaption>
+            </figure> 
+                        <figure class="gallery-item">
+                <a href="images/TripIoW2026/12.jpg" data-lightbox="gallery" data-title="Sandown Beach">
+                    <img src="images/TripIoW2026/12.jpg" alt="Sandown Beach" loading="lazy">
+                </a>
+                <figcaption class="caption">Sandown Beach</figcaption>
+            </figure>  
+            <figure class="gallery-item">
+                <a href="images/TripIoW2026/20a.jpg" data-lightbox="gallery" data-title="Mini golf">
+                    <img src="images/TripIoW2026/20a.jpg" alt="Mini golf" loading="lazy">
+                </a>
+                <figcaption class="caption">Mini golf</figcaption>
+            </figure> 
+            <figure class="gallery-item">
+                <a href="images/TripIoW2026/20b.jpg" data-lightbox="gallery" data-title="In the Sun">
+                    <img src="images/TripIoW2026/20b.jpg" alt="In the Sun" loading="lazy">
+                </a>
+                <figcaption class="caption">In the Sun </figcaption>
+            </figure> 
+            <figure class="gallery-item">
+                <a href="images/TripIoW2026/20c.jpg" data-lightbox="gallery" data-title="Mini golf">
+                    <img src="images/TripIoW2026/20c.jpg" alt="Mini golf" loading="lazy">
+                </a>
+                <figcaption class="caption">Mini golf </figcaption>
+            </figure> 
+            <figure class="gallery-item">
+                <a href="images/TripIoW2026/20d.jpg" data-lightbox="gallery" data-title="Sadegh ">
+                    <img src="images/TripIoW2026/20d.jpg" alt="Sadegh" loading="lazy">
+                </a>
+                <figcaption class="caption">Sadegh </figcaption>
+            </figure> 
+            <figure class="gallery-item">
+                <a href="images/TripIoW2026/20e.jpg" data-lightbox="gallery" data-title="Irene ">
+                    <img src="images/TripIoW2026/20e.jpg" alt="Irene" loading="lazy">
+                </a>
+                <figcaption class="caption">Irene </figcaption>
+            </figure> 
+            <figure class="gallery-item">
+                <a href="images/TripIoW2026/20f.jpg" data-lightbox="gallery" data-title="Xu ">
+                    <img src="images/TripIoW2026/20f.jpg" alt="Xu" loading="lazy">
+                </a>
+                <figcaption class="caption">Xu </figcaption>
+            </figure> 
+            <figure class="gallery-item">
+                <a href="images/TripIoW2026/21.jpg" data-lightbox="gallery" data-title="The Group">
+                    <img src="images/TripIoW2026/21.jpg" alt="The Group" loading="lazy">
+                </a>
+                <figcaption class="caption">The Group</figcaption>
+            </figure>                       
         </section>
         <p>Thank you for visiting the gallery!</p>
     </main>
