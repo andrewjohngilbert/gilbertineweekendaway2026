@@ -79,7 +79,7 @@
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW20261c.jpg" data-lightbox="gallery" data-title="Osbourne House">
-                    <img src="images/v/1c.jpg" alt="Osbourne House" loading="lazy">
+                    <img src="images/TripIoW2026/1c.jpg" alt="Osbourne House" loading="lazy">
                 </a>
                 <figcaption class="caption">Osbourne House</figcaption>
             </figure>
@@ -117,7 +117,7 @@
                 <a href="images/TripIoW2026/3.jpg" data-lightbox="gallery" data-title="Adrienne and Mona">
                     <img src="images/TripIoW2026/3.jpg" alt="On Tennyson Way="lazy">
                 </a>
-                <figcaption class="caption">Adrienne and Mona</figcaption>
+                <figcaption class="caption">On Tennyson Way=</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/4.jpg" data-lightbox="gallery" data-title="Needles">
@@ -138,20 +138,20 @@
                 <figcaption class="caption">Needles</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/PXL_20240713_195348632.MP.jpg" data-lightbox="gallery" data-title="Needles Battery">
-                    <img src="images/PXL_20240713_195348632.MP.jpg" alt="Needles Battery" loading="lazy">
+                <a href="images/TripIoW2026/5.jpg" data-lightbox="gallery" data-title="Needles Battery">
+                    <img src="images/TripIoW2026/5.jpg" alt="Needles Battery" loading="lazy">
                 </a>
                 <figcaption class="caption">Needles Battery</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/TripIoW2026/5.jpg" data-lightbox="gallery" data-title="Escape room">
-                    <img src="images/TripIoW2026/5.jpg" alt="Escape room" loading="lazy">
+                <a href="images/TripIoW2026/7.jpg" data-lightbox="gallery" data-title="Escape room">
+                    <img src="images/TripIoW2026/7.jpg" alt="Escape room" loading="lazy">
                 </a>
                 <figcaption class="caption">Escape room</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/TripIoW2026/7.jpg" data-lightbox="gallery" data-title="BBQ">
-                    <img src="images/TripIoW2026/7.jpg" alt="BBQ" loading="lazy">
+                <a href="images/TripIoW2026/1.jpg" data-lightbox="gallery" data-title="BBQ">
+                    <img src="images/TripIoW2026/11.jpg" alt="BBQ" loading="lazy">
                 </a>
                 <figcaption class="caption">BBQ</figcaption>
             </figure>
