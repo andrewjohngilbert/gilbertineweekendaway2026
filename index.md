@@ -87,151 +87,151 @@ For the Gilbertine Lab weekend away 2026, we headed to Sandown on the Isle of Wi
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/1c.jpg" data-lightbox="gallery" data-title="Osborne House">
-                    <img src="images/TripIoW2026/1c.jpg" alt="Osborne House" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/1c.jpg" alt="Osborne House" loading="lazy">
                 </a>
                 <figcaption class="caption">Osborne House</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/1c1.jpg" data-lightbox="gallery" data-title="Walking to the beach">
-                    <img src="images/TripIoW2026/1c1.jpg" alt="Walking to the beach" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/1c1.jpg" alt="Walking to the beach" loading="lazy">
                 </a>
                 <figcaption class="caption">Walking to the beach</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/1d.jpg" data-lightbox="gallery" data-title="">
-                    <img src="images/TripIoW2026/1d.jpg" alt="" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/1d.jpg" alt="" loading="lazy">
                 </a>
                 <figcaption class="caption"></figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/1f.jpg" data-lightbox="gallery" data-title="">
-                    <img src="images/TripIoW2026/1f.jpg" alt="" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/1f.jpg" alt="" loading="lazy">
                 </a>
                 <figcaption class="caption"></figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/2a.jpg" data-lightbox="gallery" data-title="TXu">
-                    <img src="images/TripIoW2026/2a.jpg" alt="Xu" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/2a.jpg" alt="Xu" loading="lazy">
                 </a>
                 <figcaption class="caption">Xu</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/2b.jpg" data-lightbox="gallery" data-title="Will">
-                    <img src="images/TripIoW2026/2b.jpg" alt="Will" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/2b.jpg" alt="Will" loading="lazy">
                 </a>
                 <figcaption class="caption">Will</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/3.jpg" data-lightbox="gallery" data-title="On Tennyson Way">
-                    <img src="images/TripIoW2026/3.jpg" alt="On Tennyson Way" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/3.jpg" alt="On Tennyson Way" loading="lazy">
                 </a>
                 <figcaption class="caption">On Tennyson Way=</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/4.jpg" data-lightbox="gallery" data-title="Needles">
-                    <img src="images/TripIoW2026/4.jpg" alt="Needles" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/4.jpg" alt="Needles" loading="lazy">
                 </a>
                 <figcaption class="caption">Needles</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/4a.jpg" data-lightbox="gallery" data-title="">
-                    <img src="images/TripIoW2026/4a.jpg" alt="" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/4a.jpg" alt="" loading="lazy">
                 </a>
                 <figcaption class="caption"></figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/4b.jpg" data-lightbox="gallery" data-title="Needles">
-                    <img src="images/TripIoW2026/4b.jpg" alt="Needles" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/4b.jpg" alt="Needles" loading="lazy">
                 </a>
                 <figcaption class="caption">Needles</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/5.jpg" data-lightbox="gallery" data-title="Needles Battery">
-                    <img src="images/TripIoW2026/5.jpg" alt="Needles Battery" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/5.jpg" alt="Needles Battery" loading="lazy">
                 </a>
                 <figcaption class="caption">Needles Battery</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/7.jpg" data-lightbox="gallery" data-title="Escape room">
-                    <img src="images/TripIoW2026/7.jpg" alt="Escape room" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/7.jpg" alt="Escape room" loading="lazy">
                 </a>
                 <figcaption class="caption">Escape room</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/11.jpg" data-lightbox="gallery" data-title="BBQ">
-                    <img src="images/TripIoW2026/11.jpg" alt="BBQ" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/11.jpg" alt="BBQ" loading="lazy">
                 </a>
                 <figcaption class="caption">BBQ</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/11.jpg" data-lightbox="gallery" data-title="Tesco">
-                    <img src="images/TripIoW2026/11.jpg" alt="Tesco" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/11.jpg" alt="Tesco" loading="lazy">
                 </a>
                 <figcaption class="caption">Tesco</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/11b.jpg" data-lightbox="gallery" data-title="Oberon">
-                    <img src="images/TripIoW2026/11b.jpg" alt="Oberon" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/11b.jpg" alt="Oberon" loading="lazy">
                 </a>
                 <figcaption class="caption">Oberon</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/11c.jpg" data-lightbox="gallery" data-title="World Cup">
-                    <img src="images/TripIoW2026/11c.jpg" alt="World Cup" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/11c.jpg" alt="World Cup" loading="lazy">
                 </a>
                 <figcaption class="caption">World Cup</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/11d.jpg" data-lightbox="gallery" data-title="Poetry for neanderthals">
-                    <img src="images/TripIoW2026/11d.jpg" alt="Poetry for neanderthals" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/11d.jpg" alt="Poetry for neanderthals" loading="lazy">
                 </a>
                 <figcaption class="caption">Poetry for neanderthals</figcaption>
             </figure> 
                         <figure class="gallery-item">
                 <a href="images/TripIoW2026/12.jpg" data-lightbox="gallery" data-title="Sandown Beach">
-                    <img src="images/TripIoW2026/12.jpg" alt="Sandown Beach" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/12.jpg" alt="Sandown Beach" loading="lazy">
                 </a>
                 <figcaption class="caption">Sandown Beach</figcaption>
             </figure>  
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/20a.jpg" data-lightbox="gallery" data-title="Mini golf">
-                    <img src="images/TripIoW2026/20a.jpg" alt="Mini golf" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/20a.jpg" alt="Mini golf" loading="lazy">
                 </a>
                 <figcaption class="caption">Mini golf</figcaption>
             </figure> 
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/20b.jpg" data-lightbox="gallery" data-title="In the Sun">
-                    <img src="images/TripIoW2026/20b.jpg" alt="In the Sun" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/20b.jpg" alt="In the Sun" loading="lazy">
                 </a>
                 <figcaption class="caption">In the Sun </figcaption>
             </figure> 
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/20c.jpg" data-lightbox="gallery" data-title="Mini golf">
-                    <img src="images/TripIoW2026/20c.jpg" alt="Mini golf" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/20c.jpg" alt="Mini golf" loading="lazy">
                 </a>
                 <figcaption class="caption">Mini golf </figcaption>
             </figure> 
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/20d.jpg" data-lightbox="gallery" data-title="Sadegh ">
-                    <img src="images/TripIoW2026/20d.jpg" alt="Sadegh" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/20d.jpg" alt="Sadegh" loading="lazy">
                 </a>
                 <figcaption class="caption">Sadegh </figcaption>
             </figure> 
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/20e.jpg" data-lightbox="gallery" data-title="Irene ">
-                    <img src="images/TripIoW2026/20e.jpg" alt="Irene" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/20e.jpg" alt="Irene" loading="lazy">
                 </a>
                 <figcaption class="caption">Irene </figcaption>
             </figure> 
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/20f.jpg" data-lightbox="gallery" data-title="Xu ">
-                    <img src="images/TripIoW2026/20f.jpg" alt="Xu" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/20f.jpg" alt="Xu" loading="lazy">
                 </a>
                 <figcaption class="caption">Xu </figcaption>
             </figure> 
             <figure class="gallery-item">
                 <a href="images/TripIoW2026/21.jpg" data-lightbox="gallery" data-title="The Group">
-                    <img src="images/TripIoW2026/21.jpg" alt="The Group" loading="lazy">
+                    <img src="images/thumbs/TripIoW2026/21.jpg" alt="The Group" loading="lazy">
                 </a>
                 <figcaption class="caption">The Group</figcaption>
             </figure>                       
