@@ -1,6 +1,7 @@
 ---
 layout: default
-title:
+title: "Gilbertine Weekend Away 2026: Isle of Wight | Andrew Gilbert, University of Surrey"
+description: "Photos from the Gilbertine research group weekend away on the Isle of Wight in 2026, with Osborne House and the Needles. Dr Andrew Gilbert, University of Surrey."
 ---
 
 <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet">
