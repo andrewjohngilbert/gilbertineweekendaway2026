@@ -86,7 +86,7 @@ For the Gilbertine Lab weekend away 2026, we headed to Sandown on the Isle of Wi
                 <figcaption class="caption">On the Ferry</figcaption>
             </figure>
             <figure class="gallery-item">
-                <a href="images/TripIoW20261c.jpg" data-lightbox="gallery" data-title="Osborne House">
+                <a href="images/TripIoW2026/1c.jpg" data-lightbox="gallery" data-title="Osborne House">
                     <img src="images/TripIoW2026/1c.jpg" alt="Osborne House" loading="lazy">
                 </a>
                 <figcaption class="caption">Osborne House</figcaption>
